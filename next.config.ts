@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
     quietDeps: true,
     silenceDeprecations: ['legacy-js-api', 'import'],
   },
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
 }
 
 export default nextConfig
