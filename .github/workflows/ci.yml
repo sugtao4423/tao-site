@@ -66,9 +66,5 @@ jobs:
           path: node_modules
           key: ${{ needs.setup.outputs.cache-key-node_modules }}
 
-      - name: Run Next.js typegen
-        if: matrix.name == 'Lint'
-        run: npx next typegen
-
       - name: Run ${{ matrix.name }}
         run: npm run ${{ matrix.script }}
