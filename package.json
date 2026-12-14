@@ -34,7 +34,7 @@
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "16.5.1",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-unused-imports": "^4.4.1",
     "prettier": "^3.9.10",
     "sass": "^1.105.2",
