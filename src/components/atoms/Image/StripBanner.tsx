@@ -5,9 +5,10 @@ import BannerImage from '@/assets/anz_head.png'
 
 export const StripBanner: React.FC<PropsWithClassName> = (props) => (
   <Image
-    priority
+    preload
     alt="鷹倉杏鈴"
     className={props.className}
+    loading="eager"
     src={BannerImage}
   />
 )
